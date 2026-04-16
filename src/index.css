@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39FF14;
+  --color-neon-blue: #00F3FF;
+  --color-neon-pink: #FF007F;
+  --color-bg-dark: #050505;
+  
+  --font-display: "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Courier New", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-display;
+  }
+}
